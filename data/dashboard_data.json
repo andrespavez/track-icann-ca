@@ -24,7 +24,7 @@
     "User": 210
   },
   "impact": {
-    "total": 52913,
+    "total": 52922,
     "average": 153.4
   },
   "top_targets": [
@@ -53,20 +53,20 @@
       "impact": 168
     },
     {
+      "repo": "mr-foxxo/vibe-os",
+      "priority": "NORMAL",
+      "stars": 48,
+      "forks": 2,
+      "owner_type": "User",
+      "impact": 50
+    },
+    {
       "repo": "bmwiedemann/openSUSE",
       "priority": "NORMAL",
       "stars": 47,
       "forks": 6,
       "owner_type": "User",
       "impact": 53
-    },
-    {
-      "repo": "mr-foxxo/vibe-os",
-      "priority": "NORMAL",
-      "stars": 47,
-      "forks": 2,
-      "owner_type": "User",
-      "impact": 49
     },
     {
       "repo": "haven-protocol-org/haven-main",
@@ -233,9 +233,9 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14563,
-      "stars": 11021,
-      "forks": 3542,
+      "impact": 14565,
+      "stars": 11022,
+      "forks": 3543,
       "owner_type": "Organization"
     },
     {
@@ -380,9 +380,9 @@
     },
     {
       "repo": "pgraug/dhyve-src",
-      "impact": 96,
+      "impact": 97,
       "stars": 91,
-      "forks": 5,
+      "forks": 6,
       "owner_type": "User"
     },
     {
@@ -1799,10 +1799,18 @@
       "old_and_new": 21,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-11-27_23-36-20",
+      "total": 345,
+      "old_only": 324,
+      "old_and_new": 21,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-11-27T23:36:20.677472+00:00",
-    "snapshot_count": 174
+    "generated_at": "2026-11-28T21:48:07.249309+00:00",
+    "snapshot_count": 175
   }
 }
