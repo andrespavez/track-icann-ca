@@ -24,7 +24,7 @@
     "User": 210
   },
   "impact": {
-    "total": 52922,
+    "total": 52929,
     "average": 153.4
   },
   "top_targets": [
@@ -40,9 +40,9 @@
       "repo": "CTSRD-CHERI/cheribsd",
       "priority": "NORMAL",
       "stars": 228,
-      "forks": 85,
+      "forks": 86,
       "owner_type": "Organization",
-      "impact": 313
+      "impact": 314
     },
     {
       "repo": "HardenedBSD/hardenedBSD-stable",
@@ -233,22 +233,22 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14565,
-      "stars": 11022,
+      "impact": 14568,
+      "stars": 11025,
       "forks": 3543,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6106,
-      "stars": 5387,
+      "impact": 6105,
+      "stars": 5386,
       "forks": 719,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 738,
-      "stars": 532,
+      "impact": 739,
+      "stars": 533,
       "forks": 206,
       "owner_type": "Organization"
     },
@@ -282,9 +282,9 @@
     },
     {
       "repo": "CTSRD-CHERI/cheribsd",
-      "impact": 313,
+      "impact": 314,
       "stars": 228,
-      "forks": 85,
+      "forks": 86,
       "owner_type": "Organization"
     },
     {
@@ -372,17 +372,17 @@
       "owner_type": "Organization"
     },
     {
+      "repo": "pgraug/dhyve-src",
+      "impact": 98,
+      "stars": 92,
+      "forks": 6,
+      "owner_type": "User"
+    },
+    {
       "repo": "havenprotocol/haven",
       "impact": 97,
       "stars": 59,
       "forks": 38,
-      "owner_type": "User"
-    },
-    {
-      "repo": "pgraug/dhyve-src",
-      "impact": 97,
-      "stars": 91,
-      "forks": 6,
       "owner_type": "User"
     },
     {
@@ -1807,10 +1807,18 @@
       "old_and_new": 21,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-11-28_21-48-07",
+      "total": 345,
+      "old_only": 324,
+      "old_and_new": 21,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-11-28T21:48:07.249309+00:00",
-    "snapshot_count": 175
+    "generated_at": "2026-11-29T21:57:51.745992+00:00",
+    "snapshot_count": 176
   }
 }
