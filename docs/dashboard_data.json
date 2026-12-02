@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 345,
+    "total": 346,
     "old_only": 324,
-    "old_and_new": 21,
+    "old_and_new": 22,
     "new_only": 0,
     "unknown": 0
   },
   "campaign": {
-    "progress": 6.1,
+    "progress": 6.4,
     "statuses": {
       "NOT_CONTACTED": 277,
       "ISSUE_OPEN": 23,
@@ -20,11 +20,11 @@
     "NORMAL": 297
   },
   "owners": {
-    "Organization": 135,
+    "Organization": 136,
     "User": 210
   },
   "impact": {
-    "total": 52943,
+    "total": 53100,
     "average": 153.5
   },
   "top_targets": [
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14572,
-      "stars": 11028,
+      "impact": 14576,
+      "stars": 11032,
       "forks": 3544,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6106,
-      "stars": 5386,
+      "impact": 6107,
+      "stars": 5387,
       "forks": 720,
       "owner_type": "Organization"
     },
@@ -296,8 +296,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 262,
-      "stars": 213,
+      "impact": 263,
+      "stars": 214,
       "forks": 49,
       "owner_type": "Organization"
     },
@@ -372,17 +372,17 @@
       "owner_type": "Organization"
     },
     {
-      "repo": "pgraug/dhyve-src",
-      "impact": 98,
-      "stars": 92,
-      "forks": 6,
-      "owner_type": "User"
-    },
-    {
       "repo": "havenprotocol/haven",
       "impact": 97,
       "stars": 59,
       "forks": 38,
+      "owner_type": "User"
+    },
+    {
+      "repo": "pgraug/dhyve-src",
+      "impact": 97,
+      "stars": 92,
+      "forks": 5,
       "owner_type": "User"
     },
     {
@@ -1823,10 +1823,18 @@
       "old_and_new": 21,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-01_05-05-05",
+      "total": 345,
+      "old_only": 324,
+      "old_and_new": 21,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-01T05:05:05.911484+00:00",
-    "snapshot_count": 177
+    "generated_at": "2026-12-02T13:47:09.774931+00:00",
+    "snapshot_count": 178
   }
 }
