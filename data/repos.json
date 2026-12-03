@@ -3,13 +3,13 @@
     "repo": "microsoft/azurelinux",
     "description": "General purpose Linux OS for Azure",
     "html_url": "https://github.com/microsoft/azurelinux",
-    "stars": 5387,
+    "stars": 5388,
     "forks": 720,
     "watchers": 137,
     "archived": false,
-    "updated_at": "2026-12-02T05:54:50Z",
-    "pushed_at": "2026-12-02T12:26:14Z",
-    "open_issues": 358,
+    "updated_at": "2026-12-03T09:33:04Z",
+    "pushed_at": "2026-12-03T15:59:00Z",
+    "open_issues": 361,
     "default_branch": "4.0",
     "fork": false,
     "owner_type": "Organization",
@@ -25,12 +25,12 @@
     ],
     "files": [
       {
-        "path": "specs/d/dns-root-data/icannbundle.pem",
-        "html_url": "https://github.com/microsoft/azurelinux/blob/96999c298b917b40421f0c3e3643c7c51a9118eb/specs/d/dns-root-data/icannbundle.pem"
+        "path": "specs/u/unbound/icannbundle.pem",
+        "html_url": "https://github.com/microsoft/azurelinux/blob/27253110da1733ca8bd15077df0cb3bea6e97b0f/specs/u/unbound/icannbundle.pem"
       },
       {
-        "path": "specs/u/unbound/icannbundle.pem",
-        "html_url": "https://github.com/microsoft/azurelinux/blob/96999c298b917b40421f0c3e3643c7c51a9118eb/specs/u/unbound/icannbundle.pem"
+        "path": "specs/d/dns-root-data/icannbundle.pem",
+        "html_url": "https://github.com/microsoft/azurelinux/blob/27253110da1733ca8bd15077df0cb3bea6e97b0f/specs/d/dns-root-data/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -43,13 +43,13 @@
     "repo": "monero-project/monero",
     "description": "Monero: the secure, private, untraceable cryptocurrency",
     "html_url": "https://github.com/monero-project/monero",
-    "stars": 11032,
-    "forks": 3544,
+    "stars": 11035,
+    "forks": 3548,
     "watchers": 501,
     "archived": false,
-    "updated_at": "2026-12-02T06:33:47Z",
-    "pushed_at": "2026-12-01T17:38:20Z",
-    "open_issues": 568,
+    "updated_at": "2026-12-03T04:58:38Z",
+    "pushed_at": "2026-12-03T16:12:59Z",
+    "open_issues": 564,
     "default_branch": "master",
     "fork": false,
     "owner_type": "Organization",
@@ -62,7 +62,7 @@
     "files": [
       {
         "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/monero-project/monero/blob/6a2694bb05cde3ca8ad3ee8468b17f8b68d9bd6e/src/common/dns_utils.cpp"
+        "html_url": "https://github.com/monero-project/monero/blob/4e838fba13ff4f0f279b072d9ab60c38af7a94b6/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -75,13 +75,13 @@
     "repo": "NLnetLabs/unbound",
     "description": "Unbound is a validating, recursive, and caching DNS resolver.",
     "html_url": "https://github.com/NLnetLabs/unbound",
-    "stars": 5113,
-    "forks": 476,
+    "stars": 5118,
+    "forks": 478,
     "watchers": 76,
     "archived": false,
-    "updated_at": "2026-12-01T14:23:40Z",
+    "updated_at": "2026-12-03T14:41:20Z",
     "pushed_at": "2026-12-01T13:22:08Z",
-    "open_issues": 413,
+    "open_issues": 414,
     "default_branch": "master",
     "fork": false,
     "owner_type": "Organization",
@@ -116,7 +116,7 @@
     "watchers": 22,
     "archived": false,
     "updated_at": "2026-11-30T13:02:47Z",
-    "pushed_at": "2026-12-01T11:46:21Z",
+    "pushed_at": "2026-12-03T16:16:12Z",
     "open_issues": 28,
     "default_branch": "master",
     "fork": false,
@@ -211,12 +211,12 @@
     "repo": "openbsd/src",
     "description": "Read-only git conversion of OpenBSD's CVS src repository. This only includes the main branch; use CVS for -stable or release branches. Send any diffs to the tech@ mailing list.",
     "html_url": "https://github.com/openbsd/src",
-    "stars": 3953,
-    "forks": 969,
+    "stars": 3955,
+    "forks": 970,
     "watchers": 177,
     "archived": false,
-    "updated_at": "2026-12-02T06:06:17Z",
-    "pushed_at": "2026-12-02T13:20:19Z",
+    "updated_at": "2026-12-03T01:59:09Z",
+    "pushed_at": "2026-12-03T14:20:17Z",
     "open_issues": 1,
     "default_branch": "master",
     "fork": false,
@@ -234,11 +234,7 @@
     "files": [
       {
         "path": "usr.sbin/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/openbsd/src/blob/0d2c1f9b91890b610975fdcfa3277cb703b4f394/usr.sbin/unbound/smallapp/unbound-anchor.c"
-      },
-      {
-        "path": "usr.sbin/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/openbsd/src/blob/03d53ff4bb1b0c7150da0e0d0b1cfc50445190c9/usr.sbin/unbound/smallapp/unbound-anchor.c"
+        "html_url": "https://github.com/openbsd/src/blob/ff6771985dfe05115e4fb16234b9aa9ec3a7dc16/usr.sbin/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -283,13 +279,13 @@
     "repo": "opnsense/src",
     "description": "OPNsense operating system",
     "html_url": "https://github.com/opnsense/src",
-    "stars": 534,
+    "stars": 535,
     "forks": 206,
     "watchers": 33,
     "archived": false,
-    "updated_at": "2026-11-30T08:32:59Z",
+    "updated_at": "2026-12-03T10:29:24Z",
     "pushed_at": "2026-11-28T10:32:20Z",
-    "open_issues": 44,
+    "open_issues": 45,
     "default_branch": "stable/26.7",
     "fork": false,
     "owner_type": "Organization",
@@ -416,8 +412,8 @@
     "watchers": 37,
     "archived": false,
     "updated_at": "2026-11-19T05:12:22Z",
-    "pushed_at": "2026-12-02T13:01:34Z",
-    "open_issues": 236,
+    "pushed_at": "2026-12-03T15:24:59Z",
+    "open_issues": 235,
     "default_branch": "main",
     "fork": false,
     "owner_type": "Organization",
@@ -804,7 +800,7 @@
     "watchers": 16,
     "archived": false,
     "updated_at": "2026-11-11T21:04:01Z",
-    "pushed_at": "2026-12-01T02:46:52Z",
+    "pushed_at": "2026-12-03T07:56:31Z",
     "open_issues": 5,
     "default_branch": "main",
     "fork": false,
@@ -925,12 +921,12 @@
         "html_url": "https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/dnssec_ta_tool/dnssec_ta_tool_wrapper.sh"
       },
       {
-        "path": "get_trust_anchor/get_trust_anchor.py",
-        "html_url": "https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/get_trust_anchor/get_trust_anchor.py"
-      },
-      {
         "path": "dnssec_ta_tool/regress/icannbundle.pem",
         "html_url": "https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/dnssec_ta_tool/regress/icannbundle.pem"
+      },
+      {
+        "path": "get_trust_anchor/get_trust_anchor.py",
+        "html_url": "https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/get_trust_anchor/get_trust_anchor.py"
       }
     ],
     "issue_url": null,
@@ -1013,7 +1009,7 @@
     "archived": false,
     "updated_at": "2026-11-25T14:08:54Z",
     "pushed_at": "2026-12-02T08:57:52Z",
-    "open_issues": 139,
+    "open_issues": 151,
     "default_branch": "main",
     "fork": false,
     "owner_type": "Organization",
@@ -1084,7 +1080,7 @@
     "watchers": 5,
     "archived": false,
     "updated_at": "2026-11-02T21:57:48Z",
-    "pushed_at": "2026-12-02T04:25:29Z",
+    "pushed_at": "2026-12-03T15:05:30Z",
     "open_issues": 0,
     "default_branch": "master",
     "fork": false,
@@ -1098,7 +1094,7 @@
     "files": [
       {
         "path": "packages/u/unbound/icannbundle.pem",
-        "html_url": "https://github.com/bmwiedemann/openSUSE/blob/89fdb26ceba50866a62090d722f1a4214c5b0305/packages/u/unbound/icannbundle.pem"
+        "html_url": "https://github.com/bmwiedemann/openSUSE/blob/2b6d0428b5ff4b7bc6c400820067e5238de1ea35/packages/u/unbound/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -1143,13 +1139,13 @@
     "repo": "FreshTomato-Project/freshtomato-arm",
     "description": "Alternative open source firmware for Broadcom based routers (ARM)",
     "html_url": "https://github.com/FreshTomato-Project/freshtomato-arm",
-    "stars": 214,
+    "stars": 216,
     "forks": 49,
     "watchers": 8,
     "archived": false,
-    "updated_at": "2026-12-01T15:19:24Z",
-    "pushed_at": "2026-12-02T13:19:25Z",
-    "open_issues": 76,
+    "updated_at": "2026-12-02T22:51:39Z",
+    "pushed_at": "2026-12-02T22:40:58Z",
+    "open_issues": 77,
     "default_branch": "arm-master",
     "fork": false,
     "owner_type": "Organization",
@@ -1162,7 +1158,7 @@
     "files": [
       {
         "path": "release/src-rt-6.x.4708/router/getdns/src/context.c",
-        "html_url": "https://github.com/FreshTomato-Project/freshtomato-arm/blob/ead8967a15363162d93f619bda4f9f4b41c6a501/release/src-rt-6.x.4708/router/getdns/src/context.c"
+        "html_url": "https://github.com/FreshTomato-Project/freshtomato-arm/blob/e22f5176567b70586e81a6853126a23218370b92/release/src-rt-6.x.4708/router/getdns/src/context.c"
       }
     ],
     "issue_url": null,
@@ -1472,7 +1468,7 @@
     "watchers": 5,
     "archived": false,
     "updated_at": "2026-11-08T08:27:58Z",
-    "pushed_at": "2026-11-29T06:16:47Z",
+    "pushed_at": "2026-12-03T10:12:34Z",
     "open_issues": 1,
     "default_branch": "master",
     "fork": false,
@@ -1486,7 +1482,7 @@
     "files": [
       {
         "path": "release/src/router/getdns/src/context.c",
-        "html_url": "https://github.com/SWRT-dev/asuswrt-bcm/blob/aef3b9f81a9ecb591669f577c105599fe999ea90/release/src/router/getdns/src/context.c"
+        "html_url": "https://github.com/SWRT-dev/asuswrt-bcm/blob/a18ceb2f73ad29b11575d86a8f2f22345c6f4ece/release/src/router/getdns/src/context.c"
       }
     ],
     "issue_url": null,
@@ -1664,8 +1660,8 @@
     "watchers": 3,
     "archived": false,
     "updated_at": "2026-11-05T16:56:59Z",
-    "pushed_at": "2026-12-01T22:30:03Z",
-    "open_issues": 12,
+    "pushed_at": "2026-12-02T18:48:48Z",
+    "open_issues": 11,
     "default_branch": "master",
     "fork": false,
     "owner_type": "Organization",
@@ -1678,7 +1674,7 @@
     "files": [
       {
         "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/nerva-project/nerva/blob/a6533ad8538fd2c45994f2808e57bddec9862a4e/src/common/dns_utils.cpp"
+        "html_url": "https://github.com/nerva-project/nerva/blob/1df37986f607a83e91136beb1f4239b175433baf/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -1785,12 +1781,12 @@
     ],
     "files": [
       {
-        "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/src/common/dns_utils.cpp"
-      },
-      {
         "path": "external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/common/dns_utils.cpp",
+        "html_url": "https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -2113,12 +2109,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -2537,12 +2533,12 @@
     ],
     "files": [
       {
-        "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/schmeckles22/SolaceCoin/blob/b33aac1c61625d1265339425115119341f12f9e2/src/common/dns_utils.cpp"
-      },
-      {
         "path": "external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/schmeckles22/SolaceCoin/blob/b33aac1c61625d1265339425115119341f12f9e2/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/common/dns_utils.cpp",
+        "html_url": "https://github.com/schmeckles22/SolaceCoin/blob/b33aac1c61625d1265339425115119341f12f9e2/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -2577,12 +2573,12 @@
     ],
     "files": [
       {
-        "path": "distribution/Monero/include/src/common/dns_utils.cpp",
-        "html_url": "https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/src/common/dns_utils.cpp"
-      },
-      {
         "path": "distribution/Monero/include/external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "distribution/Monero/include/src/common/dns_utils.cpp",
+        "html_url": "https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -2681,12 +2677,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/projekgallus/galluscoin/blob/84c33ab8cf2d187d514957110060114bc66cb944/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/projekgallus/galluscoin/blob/84c33ab8cf2d187d514957110060114bc66cb944/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/projekgallus/galluscoin/blob/84c33ab8cf2d187d514957110060114bc66cb944/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -2889,12 +2885,12 @@
     ],
     "files": [
       {
-        "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/dcycoin/xdc/blob/710e6f67d8398c85ba50eda9a9c1fc91f0e851f5/src/common/dns_utils.cpp"
-      },
-      {
         "path": "external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/dcycoin/xdc/blob/710e6f67d8398c85ba50eda9a9c1fc91f0e851f5/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/common/dns_utils.cpp",
+        "html_url": "https://github.com/dcycoin/xdc/blob/710e6f67d8398c85ba50eda9a9c1fc91f0e851f5/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -2961,12 +2957,12 @@
     ],
     "files": [
       {
-        "path": "rpms/dns-root-data/icannbundle.pem",
-        "html_url": "https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/dns-root-data/icannbundle.pem"
-      },
-      {
         "path": "rpms/unbound/icannbundle.pem",
         "html_url": "https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/unbound/icannbundle.pem"
+      },
+      {
+        "path": "rpms/dns-root-data/icannbundle.pem",
+        "html_url": "https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/dns-root-data/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -2984,7 +2980,7 @@
     "watchers": 1,
     "archived": false,
     "updated_at": "2026-11-20T13:18:57Z",
-    "pushed_at": "2026-12-02T13:40:18Z",
+    "pushed_at": "2026-12-02T14:38:13Z",
     "open_issues": 0,
     "default_branch": "main",
     "fork": false,
@@ -3010,15 +3006,11 @@
     "files": [
       {
         "path": "user/ssl/certs/icannbundle.pem",
-        "html_url": "https://github.com/chen-xin-Liam/novus-os/blob/c9a3d0e1ff6361f6e357fab59eae9bf0c5975617/user/ssl/certs/icannbundle.pem"
-      },
-      {
-        "path": "user/ssl/certs/icannbundle.pem",
-        "html_url": "https://github.com/chen-xin-Liam/novus-os/blob/e26454e2881c55246c8b9cafcc8e824b1177eb93/user/ssl/certs/icannbundle.pem"
+        "html_url": "https://github.com/chen-xin-Liam/novus-os/blob/f638059d8d03b4898628475ecd708a758763836f/user/ssl/certs/icannbundle.pem"
       },
       {
         "path": "tools/cabundle/roots.pem",
-        "html_url": "https://github.com/chen-xin-Liam/novus-os/blob/e26454e2881c55246c8b9cafcc8e824b1177eb93/tools/cabundle/roots.pem"
+        "html_url": "https://github.com/chen-xin-Liam/novus-os/blob/f638059d8d03b4898628475ecd708a758763836f/tools/cabundle/roots.pem"
       }
     ],
     "issue_url": null,
@@ -3068,8 +3060,8 @@
     "watchers": 0,
     "archived": false,
     "updated_at": "2026-11-12T16:42:14Z",
-    "pushed_at": "2026-12-01T22:13:57Z",
-    "open_issues": 0,
+    "pushed_at": "2026-12-02T13:45:02Z",
+    "open_issues": 1,
     "default_branch": "main",
     "fork": false,
     "owner_type": "Organization",
@@ -3232,7 +3224,7 @@
     "watchers": 4,
     "archived": false,
     "updated_at": "2026-11-11T23:42:48Z",
-    "pushed_at": "2026-12-02T13:01:49Z",
+    "pushed_at": "2026-12-02T22:41:06Z",
     "open_issues": 12,
     "default_branch": "mips-master",
     "fork": false,
@@ -3246,7 +3238,7 @@
     "files": [
       {
         "path": "release/src/router/getdns/src/context.c",
-        "html_url": "https://github.com/FreshTomato-Project/freshtomato-mips/blob/6ebdba4dec95408c7e05f379dad9856ab70df3d9/release/src/router/getdns/src/context.c"
+        "html_url": "https://github.com/FreshTomato-Project/freshtomato-mips/blob/4b23ae48db16d11ccbf6808e02ac4851f93716c5/release/src/router/getdns/src/context.c"
       }
     ],
     "issue_url": null,
@@ -3328,8 +3320,8 @@
     "watchers": 1,
     "archived": false,
     "updated_at": "2026-11-30T12:32:02Z",
-    "pushed_at": "2026-12-02T02:49:46Z",
-    "open_issues": 103,
+    "pushed_at": "2026-12-03T15:59:47Z",
+    "open_issues": 97,
     "default_branch": "master",
     "fork": false,
     "owner_type": "Organization",
@@ -3346,7 +3338,7 @@
     "files": [
       {
         "path": "contrib/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/MidnightBSD/src/blob/7f6f249b55a37e3df18757da5d8e2b1ff8d3b9bb/contrib/unbound/smallapp/unbound-anchor.c"
+        "html_url": "https://github.com/MidnightBSD/src/blob/31979ac028a56512aa9335944c589a69abd04dab/contrib/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -3833,12 +3825,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/Bitlitas/bitlitas/blob/9cfc72cbcbbd9f45d663ee36c8cfb7f157feaf89/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/Bitlitas/bitlitas/blob/9cfc72cbcbbd9f45d663ee36c8cfb7f157feaf89/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/Bitlitas/bitlitas/blob/9cfc72cbcbbd9f45d663ee36c8cfb7f157feaf89/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -4067,10 +4059,6 @@
       {
         "path": "tools/anchors-check/icannbundle.pem",
         "html_url": "https://github.com/pawal/gonemaster/blob/5cc3e745917415729959711c09b887a3cfc20372/tools/anchors-check/icannbundle.pem"
-      },
-      {
-        "path": "tools/anchors-check/icannbundle.pem",
-        "html_url": "https://github.com/pawal/gonemaster/blob/b83bd53b87746b0d75ab2dd0851aad8e52f86dec/tools/anchors-check/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -5144,8 +5132,8 @@
     "watchers": 1,
     "archived": false,
     "updated_at": "2026-10-26T05:40:58Z",
-    "pushed_at": "2026-12-02T01:46:16Z",
-    "open_issues": 1,
+    "pushed_at": "2026-12-03T15:35:23Z",
+    "open_issues": 0,
     "default_branch": "master",
     "fork": false,
     "owner_type": "Organization",
@@ -5162,7 +5150,7 @@
     "files": [
       {
         "path": "smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/deepin-community/unbound/blob/53092744796b515dde692c78af26345ca5fa252d/smallapp/unbound-anchor.c"
+        "html_url": "https://github.com/deepin-community/unbound/blob/fb29e78877e8ff0857ac7f15e7b797c562945601/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -5372,7 +5360,7 @@
     "watchers": 0,
     "archived": false,
     "updated_at": "2026-11-11T22:33:35Z",
-    "pushed_at": "2026-12-01T05:05:08Z",
+    "pushed_at": "2026-12-02T13:47:12Z",
     "open_issues": 0,
     "default_branch": "main",
     "fork": false,
@@ -5817,224 +5805,224 @@
     ],
     "files": [
       {
-        "path": "data/snapshots/snapshot_2026-06-20_16-03-43.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-20_16-03-43.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-03_18-26-08.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-03_18-26-08.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-17_17-14-24.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-17_17-14-24.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-08_17-31-31.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-08_17-31-31.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-02_16-32-51.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-02_16-32-51.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-08-25_14-58-54.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-08-25_14-58-54.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-21_16-23-05.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-21_16-23-05.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-08-09_14-46-14.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-08-09_14-46-14.json"
+        "path": "data/snapshots/snapshot_2026-06-24_16-48-40.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-24_16-48-40.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-07-13_17-02-21.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-13_17-02-21.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-08_16-40-37.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-08_16-40-37.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-15_18-55-34.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-15_18-55-34.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-06_17-23-26.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-06_17-23-26.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-10_17-30-54.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-10_17-30-54.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-28_15-55-35.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-28_15-55-35.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-16_18-51-24.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-16_18-51-24.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-10_17-04-33.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-10_17-04-33.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-09_16-53-56.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-09_16-53-56.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-26_16-45-22.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-26_16-45-22.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-19_15-27-27.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-19_15-27-27.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-22_15-51-17.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-22_15-51-17.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-06_15-50-48.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-06_15-50-48.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-08_16-39-40.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-08_16-39-40.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-30_16-39-42.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-30_16-39-42.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-07_15-52-15.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-07_15-52-15.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-13_17-02-21.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-06-18_17-26-02.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-18_17-26-02.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-18_17-26-02.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-24_16-48-40.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-24_16-48-40.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-19_16-40-53.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-19_16-40-53.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-04_18-39-33.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-04_18-39-33.json"
-      },
-      {
-        "path": "data/config.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/config.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-18_15-23-10.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-18_15-23-10.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-12_15-31-17.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-12_15-31-17.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-04_15-28-10.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-04_15-28-10.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-07_16-56-49.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-07_16-56-49.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-25_17-02-58.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-25_17-02-58.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-21_16-09-04.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-21_16-09-04.json"
+        "path": "data/snapshots/snapshot_2026-06-15_18-55-34.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-15_18-55-34.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-07-11_15-24-46.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-11_15-24-46.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-17_15-49-52.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-17_15-49-52.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-03_16-03-11.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-03_16-03-11.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-20_16-09-03.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-20_16-09-03.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-14_16-12-33.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-14_16-12-33.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-29_17-37-13.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-29_17-37-13.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-23_16-56-07.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-23_16-56-07.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-11_15-24-46.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-06-09_16-40-06.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-09_16-40-06.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-09_16-40-06.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-03_18-42-21.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-03_18-42-21.json"
+        "path": "data/snapshots/snapshot_2026-07-18_15-23-10.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-18_15-23-10.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-10_21-32-18.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-10_21-32-18.json"
+        "path": "data/snapshots/snapshot_2026-06-20_16-03-43.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-20_16-03-43.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-22_18-31-05.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-22_18-31-05.json"
+        "path": "data/snapshots/snapshot_2026-08-09_14-46-14.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-08-09_14-46-14.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-11_18-18-37.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-11_18-18-37.json"
+        "path": "data/snapshots/snapshot_2026-06-28_15-55-35.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-28_15-55-35.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-06-27_15-52-35.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-27_15-52-35.json"
+        "path": "data/snapshots/snapshot_2026-06-26_16-45-22.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-26_16-45-22.json"
       },
       {
-        "path": "data/snapshots/snapshot_2026-07-01_16-44-41.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-01_16-44-41.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-07-14_16-28-42.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-14_16-28-42.json"
+        "path": "data/snapshots/snapshot_2026-07-17_15-49-52.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-17_15-49-52.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-07-16_16-22-59.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-16_16-22-59.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-12_17-20-22.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-12_17-20-22.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-13_16-10-28.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-13_16-10-28.json"
-      },
-      {
-        "path": "data/snapshots/snapshot_2026-06-05_21-51-50.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-06-05_21-51-50.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-16_16-22-59.json"
       },
       {
         "path": "data/snapshots/snapshot_2026-07-15_16-23-21.json",
-        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/92a9a6eb48b312c31e9a47ec4c5872b0494e25bb/data/snapshots/snapshot_2026-07-15_16-23-21.json"
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-15_16-23-21.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-14_16-28-42.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-14_16-28-42.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-09_16-53-56.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-09_16-53-56.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-07_15-52-15.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-07_15-52-15.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-25_17-02-58.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-25_17-02-58.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-12_17-20-22.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-12_17-20-22.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-11_18-18-37.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-11_18-18-37.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-04_18-39-33.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-04_18-39-33.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-08_16-39-40.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-08_16-39-40.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-19_16-40-53.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-19_16-40-53.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-27_15-52-35.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-27_15-52-35.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-21_16-23-05.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-21_16-23-05.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-03_18-42-21.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-03_18-42-21.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-29_17-37-13.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-29_17-37-13.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-13_16-10-28.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-13_16-10-28.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-03_16-03-11.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-03_16-03-11.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-20_16-09-03.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-20_16-09-03.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-06_15-50-48.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-06_15-50-48.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-06_17-23-26.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-06_17-23-26.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-22_15-51-17.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-22_15-51-17.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-08_16-40-37.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-08_16-40-37.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-01_16-44-41.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-01_16-44-41.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-04_15-28-10.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-04_15-28-10.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-10_17-04-33.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-10_17-04-33.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-23_16-56-07.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-23_16-56-07.json"
+      },
+      {
+        "path": "data/config.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/config.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-12_15-31-17.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-12_15-31-17.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-10_21-32-18.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-10_21-32-18.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-21_16-09-04.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-21_16-09-04.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-08-25_14-58-54.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-08-25_14-58-54.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-17_17-14-24.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-17_17-14-24.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-10_17-30-54.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-10_17-30-54.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-07_16-56-49.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-07_16-56-49.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-02_16-32-51.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-02_16-32-51.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-22_18-31-05.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-22_18-31-05.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-05_21-51-50.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-05_21-51-50.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-08_17-31-31.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-08_17-31-31.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-30_16-39-42.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-30_16-39-42.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-14_16-12-33.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-14_16-12-33.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-03_18-26-08.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-03_18-26-08.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-06-16_18-51-24.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-06-16_18-51-24.json"
+      },
+      {
+        "path": "data/snapshots/snapshot_2026-07-19_15-27-27.json",
+        "html_url": "https://github.com/andrespavez/track-icann-ca/blob/09f6dcd1b9a22fc2f7df07d961c913b6436e1d78/data/snapshots/snapshot_2026-07-19_15-27-27.json"
       }
     ],
     "issue_url": null,
@@ -6069,12 +6057,12 @@
     ],
     "files": [
       {
-        "path": "kickass/src/common/dns_utils.cpp",
-        "html_url": "https://github.com/trublud/KickAss-Gui/blob/ddbce9cea11a73594b12d020bf4c2935f01e9d88/kickass/src/common/dns_utils.cpp"
-      },
-      {
         "path": "kickass/external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/trublud/KickAss-Gui/blob/ddbce9cea11a73594b12d020bf4c2935f01e9d88/kickass/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "kickass/src/common/dns_utils.cpp",
+        "html_url": "https://github.com/trublud/KickAss-Gui/blob/ddbce9cea11a73594b12d020bf4c2935f01e9d88/kickass/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -6157,7 +6145,7 @@
     "archived": false,
     "updated_at": "2025-05-29T03:36:06Z",
     "pushed_at": "2025-06-13T04:29:18Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "default_branch": "master",
     "fork": false,
     "owner_type": "User",
@@ -6701,12 +6689,12 @@
     ],
     "files": [
       {
-        "path": "free-bsd/contrib/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/beingofexistence13/multiversal-os/blob/ce9fd7358740e32ad59c6cc3d1ecbec52652dcdf/free-bsd/contrib/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "open-bsd/usr.sbin/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/beingofexistence13/multiversal-os/blob/ce9fd7358740e32ad59c6cc3d1ecbec52652dcdf/open-bsd/usr.sbin/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "free-bsd/contrib/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/beingofexistence13/multiversal-os/blob/ce9fd7358740e32ad59c6cc3d1ecbec52652dcdf/free-bsd/contrib/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -7052,7 +7040,7 @@
     "watchers": 0,
     "archived": false,
     "updated_at": "2026-10-23T04:38:57Z",
-    "pushed_at": "2026-12-02T07:51:17Z",
+    "pushed_at": "2026-12-03T16:18:20Z",
     "open_issues": 27,
     "default_branch": "main",
     "fork": false,
@@ -7070,7 +7058,7 @@
     "files": [
       {
         "path": "pkix-dnssec-anchor/iana/icannbundle.pem",
-        "html_url": "https://github.com/MarkAtwood/crate-pkix/blob/8ab1b7362c6d37c2c8cfbc84b05c1562da28e07a/pkix-dnssec-anchor/iana/icannbundle.pem"
+        "html_url": "https://github.com/MarkAtwood/crate-pkix/blob/f67026c165cb2b32930e95b72a546ce9388ea936/pkix-dnssec-anchor/iana/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -7561,12 +7549,12 @@
     ],
     "files": [
       {
-        "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/devopsralf/aeon-rebase/blob/34ad77e5585ad925cf2bb3c47c1f2f6edbea64e2/src/common/dns_utils.cpp"
-      },
-      {
         "path": "external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/devopsralf/aeon-rebase/blob/34ad77e5585ad925cf2bb3c47c1f2f6edbea64e2/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/common/dns_utils.cpp",
+        "html_url": "https://github.com/devopsralf/aeon-rebase/blob/34ad77e5585ad925cf2bb3c47c1f2f6edbea64e2/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -7665,12 +7653,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -7737,12 +7725,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/equisde/sevabit-new/blob/2cfd256cccb38c02be9386a675a5d97e176ca8a6/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/equisde/sevabit-new/blob/2cfd256cccb38c02be9386a675a5d97e176ca8a6/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/equisde/sevabit-new/blob/2cfd256cccb38c02be9386a675a5d97e176ca8a6/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -8257,12 +8245,12 @@
     ],
     "files": [
       {
-        "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/kosowwwa/TroutBucks/blob/1e0d2f5446f434a078a40994ea526f1badc9be06/src/common/dns_utils.cpp"
-      },
-      {
         "path": "external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/kosowwwa/TroutBucks/blob/1e0d2f5446f434a078a40994ea526f1badc9be06/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/common/dns_utils.cpp",
+        "html_url": "https://github.com/kosowwwa/TroutBucks/blob/1e0d2f5446f434a078a40994ea526f1badc9be06/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -9276,8 +9264,8 @@
     "watchers": 1,
     "archived": false,
     "updated_at": "2026-08-25T09:15:33Z",
-    "pushed_at": "2026-12-01T16:57:55Z",
-    "open_issues": 2,
+    "pushed_at": "2026-12-03T15:49:54Z",
+    "open_issues": 3,
     "default_branch": "main",
     "fork": false,
     "owner_type": "User",
@@ -9290,7 +9278,7 @@
     "files": [
       {
         "path": "src/common/dns_utils.cpp",
-        "html_url": "https://github.com/MYT-Core/MYT/blob/24f2ca2697d511212e53b57fff51a2f2b4852b6e/src/common/dns_utils.cpp"
+        "html_url": "https://github.com/MYT-Core/MYT/blob/686ebd3ee394e9f389f42d317b7f3d9d12b53280/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -9596,8 +9584,8 @@
     "watchers": 0,
     "archived": false,
     "updated_at": "2026-11-12T12:17:59Z",
-    "pushed_at": "2026-12-02T13:18:57Z",
-    "open_issues": 10,
+    "pushed_at": "2026-12-03T16:26:47Z",
+    "open_issues": 3,
     "default_branch": "main",
     "fork": false,
     "owner_type": "User",
@@ -9614,7 +9602,7 @@
     "files": [
       {
         "path": "crates/dedens-dnssec/src/icannbundle.pem",
-        "html_url": "https://github.com/spnngl/dedens/blob/dedd962515d4a67fbdbac95f2aa511c52cf33b59/crates/dedens-dnssec/src/icannbundle.pem"
+        "html_url": "https://github.com/spnngl/dedens/blob/cfbac206fb120400ce1184128dbbf6bc81098889/crates/dedens-dnssec/src/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -9664,7 +9652,7 @@
     "watchers": 1,
     "archived": false,
     "updated_at": "2026-11-12T04:56:13Z",
-    "pushed_at": "2026-12-01T11:56:54Z",
+    "pushed_at": "2026-12-02T18:18:39Z",
     "open_issues": 0,
     "default_branch": "main",
     "fork": false,
@@ -9682,7 +9670,7 @@
     "files": [
       {
         "path": "data/trust-anchors/icannbundle.pem",
-        "html_url": "https://github.com/takonomura/iana-root-files/blob/978d426913b2359e22b20de927d0a590066abd8c/data/trust-anchors/icannbundle.pem"
+        "html_url": "https://github.com/takonomura/iana-root-files/blob/c14af5aa0a3a195370994042e361e3e4f117fe1c/data/trust-anchors/icannbundle.pem"
       }
     ],
     "issue_url": null,
@@ -10956,7 +10944,7 @@
     "watchers": 0,
     "archived": false,
     "updated_at": "2026-11-09T19:50:58Z",
-    "pushed_at": "2026-12-01T21:21:27Z",
+    "pushed_at": "2026-12-03T12:58:13Z",
     "open_issues": 2,
     "default_branch": "main",
     "fork": false,
@@ -11325,12 +11313,12 @@
     ],
     "files": [
       {
-        "path": "src/contrib/monero-0.10.0/src/common/dns_utils.cpp",
-        "html_url": "https://github.com/shopglobal/node-xmr/blob/483cff5b02e6413d9971ad4e1e1258f9bd5b731e/src/contrib/monero-0.10.0/src/common/dns_utils.cpp"
-      },
-      {
         "path": "src/contrib/monero-0.10.0/external/unbound/smallapp/unbound-anchor.c",
         "html_url": "https://github.com/shopglobal/node-xmr/blob/483cff5b02e6413d9971ad4e1e1258f9bd5b731e/src/contrib/monero-0.10.0/external/unbound/smallapp/unbound-anchor.c"
+      },
+      {
+        "path": "src/contrib/monero-0.10.0/src/common/dns_utils.cpp",
+        "html_url": "https://github.com/shopglobal/node-xmr/blob/483cff5b02e6413d9971ad4e1e1258f9bd5b731e/src/contrib/monero-0.10.0/src/common/dns_utils.cpp"
       }
     ],
     "issue_url": null,
@@ -11461,12 +11449,12 @@
     ],
     "files": [
       {
-        "path": "external/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/samisbakedham/hollisd/blob/2935a62f38ce857580af3c79d0f1290d72081075/external/unbound/smallapp/unbound-anchor.c"
-      },
-      {
         "path": "src/common/dns_utils.cpp",
         "html_url": "https://github.com/samisbakedham/hollisd/blob/2935a62f38ce857580af3c79d0f1290d72081075/src/common/dns_utils.cpp"
+      },
+      {
+        "path": "external/unbound/smallapp/unbound-anchor.c",
+        "html_url": "https://github.com/samisbakedham/hollisd/blob/2935a62f38ce857580af3c79d0f1290d72081075/external/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
@@ -11991,13 +11979,13 @@
     "repo": "freebsd/freebsd-src",
     "description": "The FreeBSD src tree publish-only repository. Experimenting with 'simple' pull requests....",
     "html_url": "https://github.com/freebsd/freebsd-src",
-    "stars": 9506,
-    "forks": 3531,
+    "stars": 9513,
+    "forks": 3534,
     "watchers": 447,
     "archived": false,
-    "updated_at": "2026-12-02T11:46:07Z",
-    "pushed_at": "2026-12-02T09:00:29Z",
-    "open_issues": 261,
+    "updated_at": "2026-12-03T11:40:20Z",
+    "pushed_at": "2026-12-03T16:20:11Z",
+    "open_issues": 262,
     "default_branch": "main",
     "fork": false,
     "owner_type": "Organization",
@@ -12010,7 +11998,7 @@
     "files": [
       {
         "path": "contrib/unbound/smallapp/unbound-anchor.c",
-        "html_url": "https://github.com/freebsd/freebsd-src/blob/2ab5877e45d86037350774f8dfba4ef263b48758/contrib/unbound/smallapp/unbound-anchor.c"
+        "html_url": "https://github.com/freebsd/freebsd-src/blob/93f8c45c0314e1a78eb2f19074659d0f3efb2f3b/contrib/unbound/smallapp/unbound-anchor.c"
       }
     ],
     "issue_url": null,
