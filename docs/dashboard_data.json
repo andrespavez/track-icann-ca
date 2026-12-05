@@ -24,7 +24,7 @@
     "User": 210
   },
   "impact": {
-    "total": 53148,
+    "total": 53159,
     "average": 153.6
   },
   "top_targets": [
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14584,
-      "stars": 11037,
+      "impact": 14589,
+      "stars": 11042,
       "forks": 3547,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6107,
-      "stars": 5388,
+      "impact": 6106,
+      "stars": 5387,
       "forks": 719,
       "owner_type": "Organization"
     },
@@ -254,9 +254,9 @@
     },
     {
       "repo": "getdnsapi/getdns",
-      "impact": 620,
+      "impact": 621,
       "stars": 485,
-      "forks": 135,
+      "forks": 136,
       "owner_type": "Organization"
     },
     {
@@ -351,18 +351,18 @@
       "owner_type": "Organization"
     },
     {
-      "repo": "scala-network/scala-v7",
-      "impact": 108,
-      "stars": 81,
-      "forks": 27,
-      "owner_type": "Organization"
-    },
-    {
       "repo": "lattera/freebsd",
       "impact": 108,
       "stars": 69,
       "forks": 39,
       "owner_type": "User"
+    },
+    {
+      "repo": "scala-network/scala-v7",
+      "impact": 107,
+      "stars": 80,
+      "forks": 27,
+      "owner_type": "Organization"
     },
     {
       "repo": "arqma/arqma",
@@ -1847,10 +1847,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-04_22-47-41",
+      "total": 346,
+      "old_only": 324,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-04T22:47:41.134945+00:00",
-    "snapshot_count": 180
+    "generated_at": "2026-12-05T21:56:50.545562+00:00",
+    "snapshot_count": 181
   }
 }
