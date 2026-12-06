@@ -24,8 +24,8 @@
     "User": 210
   },
   "impact": {
-    "total": 53159,
-    "average": 153.6
+    "total": 53175,
+    "average": 153.7
   },
   "top_targets": [
     {
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14589,
-      "stars": 11042,
-      "forks": 3547,
+      "impact": 14598,
+      "stars": 11050,
+      "forks": 3548,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6106,
-      "stars": 5387,
+      "impact": 6105,
+      "stars": 5386,
       "forks": 719,
       "owner_type": "Organization"
     },
@@ -1855,10 +1855,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-05_21-56-50",
+      "total": 346,
+      "old_only": 324,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-05T21:56:50.545562+00:00",
-    "snapshot_count": 181
+    "generated_at": "2026-12-06T22:46:57.711546+00:00",
+    "snapshot_count": 182
   }
 }
