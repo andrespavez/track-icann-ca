@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 346,
-    "old_only": 324,
+    "total": 347,
+    "old_only": 325,
     "old_and_new": 22,
     "new_only": 0,
     "unknown": 0
   },
   "campaign": {
-    "progress": 6.4,
+    "progress": 6.3,
     "statuses": {
       "NOT_CONTACTED": 277,
       "ISSUE_OPEN": 23,
@@ -21,11 +21,11 @@
   },
   "owners": {
     "Organization": 136,
-    "User": 210
+    "User": 211
   },
   "impact": {
-    "total": 53175,
-    "average": 153.7
+    "total": 53185,
+    "average": 153.3
   },
   "top_targets": [
     {
@@ -63,10 +63,10 @@
     {
       "repo": "bmwiedemann/openSUSE",
       "priority": "NORMAL",
-      "stars": 47,
+      "stars": 46,
       "forks": 6,
       "owner_type": "User",
-      "impact": 53
+      "impact": 52
     },
     {
       "repo": "haven-protocol-org/haven-main",
@@ -233,16 +233,16 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14598,
-      "stars": 11050,
-      "forks": 3548,
+      "impact": 14602,
+      "stars": 11055,
+      "forks": 3547,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6105,
-      "stars": 5386,
-      "forks": 719,
+      "impact": 6108,
+      "stars": 5388,
+      "forks": 720,
       "owner_type": "Organization"
     },
     {
@@ -254,8 +254,8 @@
     },
     {
       "repo": "getdnsapi/getdns",
-      "impact": 621,
-      "stars": 485,
+      "impact": 622,
+      "stars": 486,
       "forks": 136,
       "owner_type": "Organization"
     },
@@ -1863,10 +1863,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-06_22-46-57",
+      "total": 346,
+      "old_only": 324,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-06T22:46:57.711546+00:00",
-    "snapshot_count": 182
+    "generated_at": "2026-12-08T03:32:56.010744+00:00",
+    "snapshot_count": 183
   }
 }
