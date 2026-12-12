@@ -24,7 +24,7 @@
     "User": 211
   },
   "impact": {
-    "total": 53233,
+    "total": 53238,
     "average": 153.4
   },
   "top_targets": [
@@ -233,23 +233,23 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14614,
-      "stars": 11064,
-      "forks": 3550,
+      "impact": 14615,
+      "stars": 11063,
+      "forks": 3552,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6110,
-      "stars": 5389,
+      "impact": 6112,
+      "stars": 5391,
       "forks": 721,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 740,
+      "impact": 739,
       "stars": 535,
-      "forks": 205,
+      "forks": 204,
       "owner_type": "Organization"
     },
     {
@@ -296,8 +296,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 267,
-      "stars": 218,
+      "impact": 268,
+      "stars": 219,
       "forks": 49,
       "owner_type": "Organization"
     },
@@ -310,8 +310,8 @@
     },
     {
       "repo": "sumoprojects/sumokoin",
-      "impact": 186,
-      "stars": 128,
+      "impact": 185,
+      "stars": 127,
       "forks": 58,
       "owner_type": "User"
     },
@@ -372,17 +372,17 @@
       "owner_type": "Organization"
     },
     {
+      "repo": "pgraug/dhyve-src",
+      "impact": 98,
+      "stars": 93,
+      "forks": 5,
+      "owner_type": "User"
+    },
+    {
       "repo": "havenprotocol/haven",
       "impact": 97,
       "stars": 59,
       "forks": 38,
-      "owner_type": "User"
-    },
-    {
-      "repo": "pgraug/dhyve-src",
-      "impact": 97,
-      "stars": 92,
-      "forks": 5,
       "owner_type": "User"
     },
     {
@@ -1895,10 +1895,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-11_07-35-38",
+      "total": 347,
+      "old_only": 325,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-11T07:35:38.330053+00:00",
-    "snapshot_count": 186
+    "generated_at": "2026-12-12T07:23:06.545620+00:00",
+    "snapshot_count": 187
   }
 }
