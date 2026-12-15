@@ -24,25 +24,25 @@
     "User": 211
   },
   "impact": {
-    "total": 53273,
+    "total": 53281,
     "average": 153.5
   },
   "top_targets": [
     {
       "repo": "truenas/os",
       "priority": "NORMAL",
-      "stars": 235,
-      "forks": 82,
+      "stars": 236,
+      "forks": 83,
       "owner_type": "Organization",
-      "impact": 317
+      "impact": 319
     },
     {
       "repo": "CTSRD-CHERI/cheribsd",
       "priority": "NORMAL",
-      "stars": 229,
+      "stars": 230,
       "forks": 86,
       "owner_type": "Organization",
-      "impact": 315
+      "impact": 316
     },
     {
       "repo": "HardenedBSD/hardenedBSD-stable",
@@ -233,22 +233,22 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14621,
-      "stars": 11067,
-      "forks": 3554,
+      "impact": 14624,
+      "stars": 11068,
+      "forks": 3556,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6111,
-      "stars": 5390,
-      "forks": 721,
+      "impact": 6113,
+      "stars": 5391,
+      "forks": 722,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 740,
-      "stars": 536,
+      "impact": 742,
+      "stars": 538,
       "forks": 204,
       "owner_type": "Organization"
     },
@@ -275,15 +275,15 @@
     },
     {
       "repo": "truenas/os",
-      "impact": 317,
-      "stars": 235,
-      "forks": 82,
+      "impact": 319,
+      "stars": 236,
+      "forks": 83,
       "owner_type": "Organization"
     },
     {
       "repo": "CTSRD-CHERI/cheribsd",
-      "impact": 315,
-      "stars": 229,
+      "impact": 316,
+      "stars": 230,
       "forks": 86,
       "owner_type": "Organization"
     },
@@ -310,15 +310,15 @@
     },
     {
       "repo": "sumoprojects/sumokoin",
-      "impact": 185,
-      "stars": 127,
+      "impact": 184,
+      "stars": 126,
       "forks": 58,
       "owner_type": "User"
     },
     {
       "repo": "ZephyrProtocol/zephyr",
-      "impact": 182,
-      "stars": 155,
+      "impact": 181,
+      "stars": 154,
       "forks": 27,
       "owner_type": "User"
     },
@@ -338,8 +338,8 @@
     },
     {
       "repo": "ryo-currency/ryo-currency",
-      "impact": 128,
-      "stars": 80,
+      "impact": 127,
+      "stars": 79,
       "forks": 48,
       "owner_type": "Organization"
     },
@@ -1919,10 +1919,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-14_05-02-42",
+      "total": 347,
+      "old_only": 325,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-14T05:02:42.149633+00:00",
-    "snapshot_count": 189
+    "generated_at": "2026-12-15T11:38:01.381052+00:00",
+    "snapshot_count": 190
   }
 }
