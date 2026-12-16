@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total": 347,
-    "old_only": 325,
+    "total": 348,
+    "old_only": 326,
     "old_and_new": 22,
     "new_only": 0,
     "unknown": 0
@@ -21,11 +21,11 @@
   },
   "owners": {
     "Organization": 136,
-    "User": 211
+    "User": 212
   },
   "impact": {
-    "total": 53281,
-    "average": 153.5
+    "total": 53294,
+    "average": 153.1
   },
   "top_targets": [
     {
@@ -233,23 +233,23 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14624,
-      "stars": 11068,
+      "impact": 14630,
+      "stars": 11074,
       "forks": 3556,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6113,
-      "stars": 5391,
+      "impact": 6111,
+      "stars": 5389,
       "forks": 722,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 742,
-      "stars": 538,
-      "forks": 204,
+      "impact": 744,
+      "stars": 539,
+      "forks": 205,
       "owner_type": "Organization"
     },
     {
@@ -268,8 +268,8 @@
     },
     {
       "repo": "pfsense/FreeBSD-src",
-      "impact": 506,
-      "stars": 173,
+      "impact": 507,
+      "stars": 174,
       "forks": 333,
       "owner_type": "Organization"
     },
@@ -296,9 +296,9 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 269,
+      "impact": 270,
       "stars": 220,
-      "forks": 49,
+      "forks": 50,
       "owner_type": "Organization"
     },
     {
@@ -1927,10 +1927,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-15_11-38-01",
+      "total": 347,
+      "old_only": 325,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-15T11:38:01.381052+00:00",
-    "snapshot_count": 190
+    "generated_at": "2026-12-16T07:17:07.077839+00:00",
+    "snapshot_count": 191
   }
 }
