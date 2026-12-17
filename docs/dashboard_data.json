@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total": 348,
-    "old_only": 326,
+    "total": 349,
+    "old_only": 327,
     "old_and_new": 22,
     "new_only": 0,
     "unknown": 0
@@ -21,11 +21,11 @@
   },
   "owners": {
     "Organization": 136,
-    "User": 212
+    "User": 213
   },
   "impact": {
-    "total": 53305,
-    "average": 153.2
+    "total": 53372,
+    "average": 152.9
   },
   "top_targets": [
     {
@@ -71,10 +71,10 @@
     {
       "repo": "haven-protocol-org/haven-main",
       "priority": "NORMAL",
-      "stars": 41,
+      "stars": 42,
       "forks": 21,
       "owner_type": "Organization",
-      "impact": 62
+      "impact": 63
     },
     {
       "repo": "salvium/salvium",
@@ -233,9 +233,9 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14631,
-      "stars": 11074,
-      "forks": 3557,
+      "impact": 14629,
+      "stars": 11071,
+      "forks": 3558,
       "owner_type": "Organization"
     },
     {
@@ -1943,10 +1943,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-16_22-50-20",
+      "total": 348,
+      "old_only": 326,
+      "old_and_new": 22,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-16T22:50:20.331432+00:00",
-    "snapshot_count": 192
+    "generated_at": "2026-12-17T19:44:44.801726+00:00",
+    "snapshot_count": 193
   }
 }
