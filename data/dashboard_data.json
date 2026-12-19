@@ -20,12 +20,12 @@
     "NORMAL": 297
   },
   "owners": {
-    "Organization": 137,
-    "User": 212
+    "Organization": 136,
+    "User": 213
   },
   "impact": {
-    "total": 55988,
-    "average": 160.4
+    "total": 53391,
+    "average": 153.0
   },
   "top_targets": [
     {
@@ -233,23 +233,16 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14635,
+      "impact": 14637,
       "stars": 11075,
-      "forks": 3560,
+      "forks": 3562,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6111,
-      "stars": 5389,
+      "impact": 6113,
+      "stars": 5391,
       "forks": 722,
-      "owner_type": "Organization"
-    },
-    {
-      "repo": "Asuswrt-Merlin/asuswrt-merlin.ng-3004.gnuton",
-      "impact": 2596,
-      "stars": 2439,
-      "forks": 157,
       "owner_type": "Organization"
     },
     {
@@ -323,17 +316,17 @@
       "owner_type": "User"
     },
     {
-      "repo": "ZephyrProtocol/zephyr",
-      "impact": 181,
-      "stars": 154,
-      "forks": 27,
-      "owner_type": "User"
-    },
-    {
       "repo": "xyzmos/GeekDNS",
       "impact": 181,
       "stars": 156,
       "forks": 25,
+      "owner_type": "User"
+    },
+    {
+      "repo": "ZephyrProtocol/zephyr",
+      "impact": 180,
+      "stars": 154,
+      "forks": 26,
       "owner_type": "User"
     },
     {
@@ -380,8 +373,8 @@
     },
     {
       "repo": "pgraug/dhyve-src",
-      "impact": 98,
-      "stars": 93,
+      "impact": 99,
+      "stars": 94,
       "forks": 5,
       "owner_type": "User"
     },
@@ -405,6 +398,13 @@
       "stars": 59,
       "forks": 34,
       "owner_type": "Organization"
+    },
+    {
+      "repo": "AnthonyTechhh/ZephyrWallet",
+      "impact": 91,
+      "stars": 47,
+      "forks": 44,
+      "owner_type": "User"
     }
   ],
   "trend": [
@@ -1959,10 +1959,18 @@
       "old_and_new": 22,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-18_18-57-52",
+      "total": 349,
+      "old_only": 326,
+      "old_and_new": 23,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-18T18:57:52.845561+00:00",
-    "snapshot_count": 194
+    "generated_at": "2026-12-19T18:23:34.118178+00:00",
+    "snapshot_count": 195
   }
 }
