@@ -24,8 +24,8 @@
     "User": 213
   },
   "impact": {
-    "total": 53391,
-    "average": 153.0
+    "total": 53415,
+    "average": 153.1
   },
   "top_targets": [
     {
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14637,
-      "stars": 11075,
-      "forks": 3562,
+      "impact": 14641,
+      "stars": 11077,
+      "forks": 3564,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6113,
-      "stars": 5391,
+      "impact": 6114,
+      "stars": 5392,
       "forks": 722,
       "owner_type": "Organization"
     },
@@ -268,8 +268,8 @@
     },
     {
       "repo": "pfsense/FreeBSD-src",
-      "impact": 507,
-      "stars": 174,
+      "impact": 508,
+      "stars": 175,
       "forks": 333,
       "owner_type": "Organization"
     },
@@ -316,17 +316,17 @@
       "owner_type": "User"
     },
     {
+      "repo": "ZephyrProtocol/zephyr",
+      "impact": 181,
+      "stars": 155,
+      "forks": 26,
+      "owner_type": "User"
+    },
+    {
       "repo": "xyzmos/GeekDNS",
       "impact": 181,
       "stars": 156,
       "forks": 25,
-      "owner_type": "User"
-    },
-    {
-      "repo": "ZephyrProtocol/zephyr",
-      "impact": 180,
-      "stars": 154,
-      "forks": 26,
       "owner_type": "User"
     },
     {
@@ -373,8 +373,8 @@
     },
     {
       "repo": "pgraug/dhyve-src",
-      "impact": 99,
-      "stars": 94,
+      "impact": 100,
+      "stars": 95,
       "forks": 5,
       "owner_type": "User"
     },
@@ -1967,10 +1967,18 @@
       "old_and_new": 23,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-19_18-23-34",
+      "total": 349,
+      "old_only": 326,
+      "old_and_new": 23,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-19T18:23:34.118178+00:00",
-    "snapshot_count": 195
+    "generated_at": "2026-12-20T18:49:44.155347+00:00",
+    "snapshot_count": 196
   }
 }
