@@ -20,11 +20,12 @@
     "NORMAL": 297
   },
   "owners": {
-    "Organization": 136,
-    "User": 213
+    "Organization": 134,
+    "User": 212,
+    "null": 3
   },
   "impact": {
-    "total": 53415,
+    "total": 53427,
     "average": 153.1
   },
   "top_targets": [
@@ -234,21 +235,21 @@
     {
       "repo": "monero-project/monero",
       "impact": 14641,
-      "stars": 11077,
-      "forks": 3564,
+      "stars": 11079,
+      "forks": 3562,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6114,
+      "impact": 6115,
       "stars": 5392,
-      "forks": 722,
+      "forks": 723,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 744,
-      "stars": 539,
+      "impact": 746,
+      "stars": 541,
       "forks": 205,
       "owner_type": "Organization"
     },
@@ -296,8 +297,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 270,
-      "stars": 220,
+      "impact": 271,
+      "stars": 221,
       "forks": 50,
       "owner_type": "Organization"
     },
@@ -1975,10 +1976,18 @@
       "old_and_new": 23,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-20_18-49-44",
+      "total": 349,
+      "old_only": 326,
+      "old_and_new": 23,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-20T18:49:44.155347+00:00",
-    "snapshot_count": 196
+    "generated_at": "2026-12-21T22:22:11.874936+00:00",
+    "snapshot_count": 197
   }
 }
