@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 349,
-    "old_only": 326,
-    "old_and_new": 23,
+    "total": 351,
+    "old_only": 327,
+    "old_and_new": 24,
     "new_only": 0,
     "unknown": 0
   },
   "campaign": {
-    "progress": 6.6,
+    "progress": 6.8,
     "statuses": {
       "NOT_CONTACTED": 277,
       "ISSUE_OPEN": 23,
@@ -20,22 +20,21 @@
     "NORMAL": 297
   },
   "owners": {
-    "Organization": 134,
-    "User": 212,
-    "null": 3
+    "Organization": 137,
+    "User": 214
   },
   "impact": {
-    "total": 53427,
+    "total": 53744,
     "average": 153.1
   },
   "top_targets": [
     {
       "repo": "truenas/os",
       "priority": "NORMAL",
-      "stars": 236,
+      "stars": 237,
       "forks": 83,
       "owner_type": "Organization",
-      "impact": 319
+      "impact": 320
     },
     {
       "repo": "CTSRD-CHERI/cheribsd",
@@ -234,16 +233,16 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14641,
+      "impact": 14640,
       "stars": 11079,
-      "forks": 3562,
+      "forks": 3561,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6115,
-      "stars": 5392,
-      "forks": 723,
+      "impact": 6117,
+      "stars": 5393,
+      "forks": 724,
       "owner_type": "Organization"
     },
     {
@@ -276,8 +275,8 @@
     },
     {
       "repo": "truenas/os",
-      "impact": 319,
-      "stars": 236,
+      "impact": 320,
+      "stars": 237,
       "forks": 83,
       "owner_type": "Organization"
     },
@@ -297,8 +296,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 271,
-      "stars": 221,
+      "impact": 272,
+      "stars": 222,
       "forks": 50,
       "owner_type": "Organization"
     },
@@ -1984,10 +1983,18 @@
       "old_and_new": 23,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-21_22-22-11",
+      "total": 349,
+      "old_only": 326,
+      "old_and_new": 23,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-21T22:22:11.874936+00:00",
-    "snapshot_count": 197
+    "generated_at": "2026-12-22T21:01:10.548852+00:00",
+    "snapshot_count": 198
   }
 }
