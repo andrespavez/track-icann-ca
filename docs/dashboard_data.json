@@ -24,7 +24,7 @@
     "User": 214
   },
   "impact": {
-    "total": 53772,
+    "total": 53790,
     "average": 153.2
   },
   "top_targets": [
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14648,
-      "stars": 11084,
+      "impact": 14650,
+      "stars": 11086,
       "forks": 3564,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6118,
-      "stars": 5394,
+      "impact": 6119,
+      "stars": 5395,
       "forks": 724,
       "owner_type": "Organization"
     },
@@ -296,9 +296,9 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 273,
+      "impact": 275,
       "stars": 223,
-      "forks": 50,
+      "forks": 52,
       "owner_type": "Organization"
     },
     {
@@ -386,18 +386,18 @@
       "owner_type": "User"
     },
     {
+      "repo": "wownero/wownero",
+      "impact": 94,
+      "stars": 59,
+      "forks": 35,
+      "owner_type": "Organization"
+    },
+    {
       "repo": "noloader/Build-Scripts",
       "impact": 93,
       "stars": 71,
       "forks": 22,
       "owner_type": "User"
-    },
-    {
-      "repo": "wownero/wownero",
-      "impact": 93,
-      "stars": 59,
-      "forks": 34,
-      "owner_type": "Organization"
     },
     {
       "repo": "AnthonyTechhh/ZephyrWallet",
@@ -2007,10 +2007,18 @@
       "old_and_new": 24,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-24_21-21-05",
+      "total": 351,
+      "old_only": 327,
+      "old_and_new": 24,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-24T21:21:05.259983+00:00",
-    "snapshot_count": 200
+    "generated_at": "2026-12-25T20:15:25.174903+00:00",
+    "snapshot_count": 201
   }
 }
