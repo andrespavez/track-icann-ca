@@ -24,8 +24,8 @@
     "User": 214
   },
   "impact": {
-    "total": 53790,
-    "average": 153.2
+    "total": 53803,
+    "average": 153.3
   },
   "top_targets": [
     {
@@ -213,35 +213,35 @@
       "impact": 31
     },
     {
-      "repo": "HardenedBSD/hardenedBSD-playground",
-      "priority": "NORMAL",
-      "stars": 14,
-      "forks": 4,
-      "owner_type": "Organization",
-      "impact": 18
-    },
-    {
       "repo": "cadets/freebsd-old",
       "priority": "NORMAL",
       "stars": 13,
       "forks": 7,
       "owner_type": "Organization",
       "impact": 20
+    },
+    {
+      "repo": "HardenedBSD/hardenedBSD-playground",
+      "priority": "NORMAL",
+      "stars": 13,
+      "forks": 4,
+      "owner_type": "Organization",
+      "impact": 17
     }
   ],
   "high_priority": [],
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14650,
-      "stars": 11086,
+      "impact": 14654,
+      "stars": 11090,
       "forks": 3564,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6119,
-      "stars": 5395,
+      "impact": 6120,
+      "stars": 5396,
       "forks": 724,
       "owner_type": "Organization"
     },
@@ -296,8 +296,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 275,
-      "stars": 223,
+      "impact": 276,
+      "stars": 224,
       "forks": 52,
       "owner_type": "Organization"
     },
@@ -373,8 +373,8 @@
     },
     {
       "repo": "pgraug/dhyve-src",
-      "impact": 101,
-      "stars": 96,
+      "impact": 102,
+      "stars": 97,
       "forks": 5,
       "owner_type": "User"
     },
@@ -394,9 +394,9 @@
     },
     {
       "repo": "noloader/Build-Scripts",
-      "impact": 93,
+      "impact": 92,
       "stars": 71,
-      "forks": 22,
+      "forks": 21,
       "owner_type": "User"
     },
     {
@@ -2015,10 +2015,18 @@
       "old_and_new": 24,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-25_20-15-25",
+      "total": 351,
+      "old_only": 327,
+      "old_and_new": 24,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-25T20:15:25.174903+00:00",
-    "snapshot_count": 201
+    "generated_at": "2026-12-26T19:09:53.336102+00:00",
+    "snapshot_count": 202
   }
 }
