@@ -1,10 +1,10 @@
 {
   "summary": {
     "total": 351,
-    "old_only": 327,
+    "old_only": 326,
     "old_and_new": 24,
     "new_only": 0,
-    "unknown": 0
+    "unknown": 1
   },
   "campaign": {
     "progress": 6.8,
@@ -24,7 +24,7 @@
     "User": 214
   },
   "impact": {
-    "total": 53847,
+    "total": 53859,
     "average": 153.4
   },
   "top_targets": [
@@ -32,9 +32,9 @@
       "repo": "truenas/os",
       "priority": "NORMAL",
       "stars": 237,
-      "forks": 83,
+      "forks": 84,
       "owner_type": "Organization",
-      "impact": 320
+      "impact": 321
     },
     {
       "repo": "CTSRD-CHERI/cheribsd",
@@ -233,23 +233,23 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14668,
-      "stars": 11101,
-      "forks": 3567,
+      "impact": 14672,
+      "stars": 11102,
+      "forks": 3570,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6122,
-      "stars": 5399,
-      "forks": 723,
+      "impact": 6125,
+      "stars": 5401,
+      "forks": 724,
       "owner_type": "Organization"
     },
     {
       "repo": "opnsense/src",
-      "impact": 748,
+      "impact": 749,
       "stars": 542,
-      "forks": 206,
+      "forks": 207,
       "owner_type": "Organization"
     },
     {
@@ -275,9 +275,9 @@
     },
     {
       "repo": "truenas/os",
-      "impact": 320,
+      "impact": 321,
       "stars": 237,
-      "forks": 83,
+      "forks": 84,
       "owner_type": "Organization"
     },
     {
@@ -2039,10 +2039,18 @@
       "old_and_new": 24,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-28_23-50-54",
+      "total": 351,
+      "old_only": 327,
+      "old_and_new": 24,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-28T23:50:54.437662+00:00",
-    "snapshot_count": 204
+    "generated_at": "2026-12-29T21:41:30.608521+00:00",
+    "snapshot_count": 205
   }
 }

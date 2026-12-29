@@ -1,8 +1,8 @@
 # ICANN Root CA Migration
 
-Generated: 2026-12-28T23:50:54.082500+00:00
+Generated: 2026-12-29T21:41:30.289169+00:00
 
-## OLD_ONLY (327)
+## OLD_ONLY (326)
 
 ### a3rk/remix
 
@@ -13,18 +13,6 @@ Affected files: 1
 Source locations:
 
 - https://github.com/a3rk/remix/blob/54f4f30ff72b230a099c7b94f7dd42abd17249ff/src/common/dns_utils.cpp
-
----
-
-### a3rk/remix-web-wallet
-
-Repository: https://github.com/a3rk/remix-web-wallet
-
-Affected files: 1
-
-Source locations:
-
-- https://github.com/a3rk/remix-web-wallet/blob/997215eb877a52e569da8dc180ce00d7a960ed80/src_native/common/dns_utils.cpp
 
 ---
 
@@ -422,7 +410,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/bmwiedemann/openSUSE/blob/bdefc9aa6ea609d5f99bc4925ee1920e7a4c8e86/packages/u/unbound/icannbundle.pem
+- https://github.com/bmwiedemann/openSUSE/blob/88f03c5295c9d78ef5e7f52b1062ba1f55550cc4/packages/u/unbound/icannbundle.pem
 
 ---
 
@@ -566,8 +554,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/external/unbound/smallapp/unbound-anchor.c
 - https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/src/common/dns_utils.cpp
+- https://github.com/charnacrypto/charnacoin/blob/bd82e2b5686fa9ab32aa20808cd89e1bcd227806/external/unbound/smallapp/unbound-anchor.c
 
 ---
 
@@ -1146,8 +1134,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/ExodusVPN/resolver/blob/44357a5dd6077898179676c9dc52d0cbca546b4d/keys/icannbundle.pem
 - https://github.com/ExodusVPN/resolver/blob/44357a5dd6077898179676c9dc52d0cbca546b4d/data/icannbundle.pem
+- https://github.com/ExodusVPN/resolver/blob/44357a5dd6077898179676c9dc52d0cbca546b4d/keys/icannbundle.pem
 
 ---
 
@@ -1231,9 +1219,9 @@ Affected files: 3
 
 Source locations:
 
+- https://github.com/freight-trust/trust-anchors/blob/f856fe21007b1bfa8efc479406b0bd79074d2b4c/dnssec_ta_tool/dnssec_ta_tool_wrapper.sh
 - https://github.com/freight-trust/trust-anchors/blob/f856fe21007b1bfa8efc479406b0bd79074d2b4c/dnssec_ta_tool/regress/icannbundle.pem
 - https://github.com/freight-trust/trust-anchors/blob/f856fe21007b1bfa8efc479406b0bd79074d2b4c/root.py
-- https://github.com/freight-trust/trust-anchors/blob/f856fe21007b1bfa8efc479406b0bd79074d2b4c/dnssec_ta_tool/dnssec_ta_tool_wrapper.sh
 
 ---
 
@@ -1245,7 +1233,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/FreshTomato-Project/freshtomato-arm/blob/17e347dd181e1f486ab494c0a20ff9212d30967e/release/src-rt-6.x.4708/router/getdns/src/context.c
+- https://github.com/FreshTomato-Project/freshtomato-arm/blob/8093d5c5812bcdbdaa0b182d4ab25bc7b4f6c14c/release/src-rt-6.x.4708/router/getdns/src/context.c
 
 ---
 
@@ -1257,7 +1245,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/FreshTomato-Project/freshtomato-mips/blob/3b960c5769903acf4fc458182da58d6f0d252d4a/release/src/router/getdns/src/context.c
+- https://github.com/FreshTomato-Project/freshtomato-mips/blob/c2b87d75a6262cbfb3cfb1fa6f53f256b59f217c/release/src/router/getdns/src/context.c
 
 ---
 
@@ -1293,8 +1281,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/src/common/dns_utils.cpp
 - https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/external/unbound/smallapp/unbound-anchor.c
+- https://github.com/gkruja/MoneroAndroidwallet/blob/2e7fa734ef9a49d566e1abbfc6c1c4b4b790d629/distribution/Monero/include/src/common/dns_utils.cpp
 
 ---
 
@@ -1403,7 +1391,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/gsmlg-dev/yellow-dog/blob/93779d4e06a1a59d72b82caf0dd78583fe512a21/apps/ex_dns/priv/data/icannbundle.pem
+- https://github.com/gsmlg-dev/yellow-dog/blob/fd99721c2e68bbc21fcbf72cde1496765a384443/apps/ex_dns/priv/data/icannbundle.pem
 
 ---
 
@@ -1571,7 +1559,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/hezhijie0327/ZJDNS/blob/9dba5a2fb60bca6e105e6c89c39aba8213dbde8e/server/resolver/dnssec/cms_verify.go
+- https://github.com/hezhijie0327/ZJDNS/blob/273bf2280483e0e09be1682a4e16803f9f2fb8b4/server/resolver/dnssec/cms_verify.go
 
 ---
 
@@ -1956,9 +1944,9 @@ Affected files: 3
 
 Source locations:
 
-- https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/dnssec_ta_tool/regress/icannbundle.pem
 - https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/dnssec_ta_tool/dnssec_ta_tool_wrapper.sh
 - https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/get_trust_anchor/get_trust_anchor.py
+- https://github.com/kirei/dnssec-ta-tools/blob/414c1e709bf4b5005f98cadbbf2c6ea6497f3c71/dnssec_ta_tool/regress/icannbundle.pem
 
 ---
 
@@ -1994,7 +1982,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/konstantinGrischuk/DarkCube/blob/3a91a75e33ba22f4101c0e106eb741566cbc22d7/darkcube-packages/BaseOS/unbound/icannbundle.pem
+- https://github.com/konstantinGrischuk/DarkCube/blob/6b9c9dc8321a876c428fd64fc1aef75498e4886e/darkcube-packages/BaseOS/unbound/icannbundle.pem
 
 ---
 
@@ -2019,8 +2007,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/external/unbound/smallapp/unbound-anchor.c
 - https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/src/common/dns_utils.cpp
+- https://github.com/kparen/MXTC/blob/3a5c9fb1008b632870015a22557dbe07badc8442/external/unbound/smallapp/unbound-anchor.c
 
 ---
 
@@ -2188,8 +2176,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/microsoft/azurelinux/blob/67fd9d1cabc1f376c2017fc0a946204ef298a089/specs/u/unbound/icannbundle.pem
-- https://github.com/microsoft/azurelinux/blob/67fd9d1cabc1f376c2017fc0a946204ef298a089/specs/d/dns-root-data/icannbundle.pem
+- https://github.com/microsoft/azurelinux/blob/8a0e7b22dea25a8169524b69bc461b17c83b78bf/specs/u/unbound/icannbundle.pem
+- https://github.com/microsoft/azurelinux/blob/8a0e7b22dea25a8169524b69bc461b17c83b78bf/specs/d/dns-root-data/icannbundle.pem
 
 ---
 
@@ -2273,7 +2261,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/monero-project/monero/blob/3a81cc80b41e45be87eb63573d686a11f407f09a/src/common/dns_utils.cpp
+- https://github.com/monero-project/monero/blob/dc48eeecd043e345c07b5b962a2db59d4e2a28c1/src/common/dns_utils.cpp
 
 ---
 
@@ -2513,7 +2501,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/noloader/Build-Scripts/blob/12c6cbf3cae18759c210c83475f0d07e4dd91bf7/bootstrap/icannbundle.pem
+- https://github.com/noloader/Build-Scripts/blob/7b1d855cdbecc47876d9e7a442f4af6829680c5f/bootstrap/icannbundle.pem
 
 ---
 
@@ -2730,7 +2718,7 @@ Affected files: 1
 
 Source locations:
 
-- https://github.com/opnsense/src/blob/7a03af6ea63bf313d817a8a6417de059d6fc9b10/contrib/unbound/smallapp/unbound-anchor.c
+- https://github.com/opnsense/src/blob/6d241160a8c5358d50849e2fe563232e2dd2883d/contrib/unbound/smallapp/unbound-anchor.c
 
 ---
 
@@ -2766,8 +2754,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/unbound/icannbundle.pem
 - https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/dns-root-data/icannbundle.pem
+- https://github.com/p5/hummingbird-rpms/blob/5b6528a0a121bbe5c9c29bb5a9103c8a429d899d/rpms/unbound/icannbundle.pem
 
 ---
 
@@ -2779,8 +2767,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/patmaddox/test-subtree/blob/a8da52322e11213c38a37bfa659c9c6b3943873f/freebsd-src.git/b/main/contrib/unbound/smallapp/unbound-anchor.c
 - https://github.com/patmaddox/test-subtree/blob/a8da52322e11213c38a37bfa659c9c6b3943873f/freebsd-src.git/b/stable/14/contrib/unbound/smallapp/unbound-anchor.c
+- https://github.com/patmaddox/test-subtree/blob/a8da52322e11213c38a37bfa659c9c6b3943873f/freebsd-src.git/b/main/contrib/unbound/smallapp/unbound-anchor.c
 
 ---
 
@@ -3118,8 +3106,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/samisbakedham/Clerici/blob/5a1c9c9b93c1545162e39cd948a05d290aacfcbf/src/common/dns_utils.cpp
 - https://github.com/samisbakedham/Clerici/blob/5a1c9c9b93c1545162e39cd948a05d290aacfcbf/external/unbound/smallapp/unbound-anchor.c
+- https://github.com/samisbakedham/Clerici/blob/5a1c9c9b93c1545162e39cd948a05d290aacfcbf/src/common/dns_utils.cpp
 
 ---
 
@@ -3374,8 +3362,8 @@ Affected files: 2
 
 Source locations:
 
-- https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/src/common/dns_utils.cpp
 - https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/external/unbound/smallapp/unbound-anchor.c
+- https://github.com/sumoproject/sumokoin/blob/ea644c9b7b0809c9b225e49df03a5281bf08a674/src/common/dns_utils.cpp
 
 ---
 
