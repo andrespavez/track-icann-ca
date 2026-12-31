@@ -24,7 +24,7 @@
     "User": 215
   },
   "impact": {
-    "total": 53874,
+    "total": 53886,
     "average": 153.1
   },
   "top_targets": [
@@ -208,9 +208,9 @@
       "repo": "nerva-project/nerva",
       "priority": "NORMAL",
       "stars": 14,
-      "forks": 17,
+      "forks": 18,
       "owner_type": "Organization",
-      "impact": 31
+      "impact": 32
     },
     {
       "repo": "cadets/freebsd-old",
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14676,
-      "stars": 11107,
-      "forks": 3569,
+      "impact": 14678,
+      "stars": 11108,
+      "forks": 3570,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6126,
-      "stars": 5402,
+      "impact": 6128,
+      "stars": 5404,
       "forks": 724,
       "owner_type": "Organization"
     },
@@ -401,8 +401,8 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-mips",
-      "impact": 85,
-      "stars": 66,
+      "impact": 86,
+      "stars": 67,
       "forks": 19,
       "owner_type": "Organization"
     }
@@ -2055,10 +2055,18 @@
       "old_and_new": 24,
       "new_only": 0,
       "unknown": 1
+    },
+    {
+      "timestamp": "2026-12-31_00-41-11",
+      "total": 352,
+      "old_only": 327,
+      "old_and_new": 25,
+      "new_only": 0,
+      "unknown": 0
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-31T00:41:11.357869+00:00",
-    "snapshot_count": 206
+    "generated_at": "2026-12-31T20:58:59.547648+00:00",
+    "snapshot_count": 207
   }
 }
