@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 351,
-    "old_only": 326,
-    "old_and_new": 24,
+    "total": 352,
+    "old_only": 327,
+    "old_and_new": 25,
     "new_only": 0,
-    "unknown": 1
+    "unknown": 0
   },
   "campaign": {
-    "progress": 6.8,
+    "progress": 7.1,
     "statuses": {
       "NOT_CONTACTED": 277,
       "ISSUE_OPEN": 23,
@@ -21,11 +21,11 @@
   },
   "owners": {
     "Organization": 137,
-    "User": 214
+    "User": 215
   },
   "impact": {
-    "total": 53859,
-    "average": 153.4
+    "total": 53874,
+    "average": 153.1
   },
   "top_targets": [
     {
@@ -233,15 +233,15 @@
   "high_impact": [
     {
       "repo": "monero-project/monero",
-      "impact": 14672,
-      "stars": 11102,
-      "forks": 3570,
+      "impact": 14676,
+      "stars": 11107,
+      "forks": 3569,
       "owner_type": "Organization"
     },
     {
       "repo": "microsoft/azurelinux",
-      "impact": 6125,
-      "stars": 5401,
+      "impact": 6126,
+      "stars": 5402,
       "forks": 724,
       "owner_type": "Organization"
     },
@@ -296,9 +296,9 @@
     },
     {
       "repo": "FreshTomato-Project/freshtomato-arm",
-      "impact": 279,
+      "impact": 280,
       "stars": 226,
-      "forks": 53,
+      "forks": 54,
       "owner_type": "Organization"
     },
     {
@@ -393,18 +393,18 @@
       "owner_type": "Organization"
     },
     {
-      "repo": "noloader/Build-Scripts",
-      "impact": 92,
-      "stars": 71,
-      "forks": 21,
-      "owner_type": "User"
-    },
-    {
       "repo": "AnthonyTechhh/ZephyrWallet",
       "impact": 91,
       "stars": 47,
       "forks": 44,
       "owner_type": "User"
+    },
+    {
+      "repo": "FreshTomato-Project/freshtomato-mips",
+      "impact": 85,
+      "stars": 66,
+      "forks": 19,
+      "owner_type": "Organization"
     }
   ],
   "trend": [
@@ -2047,10 +2047,18 @@
       "old_and_new": 24,
       "new_only": 0,
       "unknown": 0
+    },
+    {
+      "timestamp": "2026-12-29_21-41-30",
+      "total": 351,
+      "old_only": 326,
+      "old_and_new": 24,
+      "new_only": 0,
+      "unknown": 1
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-29T21:41:30.608521+00:00",
-    "snapshot_count": 205
+    "generated_at": "2026-12-31T00:41:11.357869+00:00",
+    "snapshot_count": 206
   }
 }
